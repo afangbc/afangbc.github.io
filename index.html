@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Austin Fang</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a href="#home" class="logo">Austin Fang</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#music">Music</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero reveal">
+      <p class="eyebrow">Student • Researcher • Builder</p>
+      <h1>Hi, I’m Austin.</h1>
+      <p class="lead">I like to learn, build, and grow.</p>
+    </section>
+
+    <section id="about" class="reveal">
+      <div class="about-grid">
+        <div class="about-panel">
+          <p class="eyebrow">Now</p>
+          <div class="info-pill">📍 Frisco, Texas</div>
+          <div class="info-pill" id="central-time">Central Time</div>
+        </div>
+        <div class="about-copy">
+          <h2>About</h2>
+          <p class="section-text">Welcome! I'm currently a sophomore at Frisco High School and have interests in competitive programming, vision/robotics research, deep learning, and math. Outside of academics, I also like to play poker and chess, play/listen to music, and run.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="reveal">
+      <h2>Research</h2>
+      <div class="grid">
+        <article class="research-card">
+          <h3>Human-Computer Interaction</h3>
+          <p class="card-copy">Work in progress; focusing on how interface design can make tools feel more intuitive, useful, and human-centered.</p>
+        </article>
+        <article class="research-card">
+          <h3>Computer Vision Satellite Analysis</h3>
+          <p class="card-copy">Work in progress, exploring how computer vision techniques can support analysis of satellite imagery and spatial patterns.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <h2>Projects</h2>
+      <div class="grid">
+        
+        <article class="project-card">
+          <h3>🌙 Project Lumina</h3>
+          <p class="card-copy">I am the Founder of Project Lumina - an organization of developers based in Texas working towards engineering technological tools meant to improve daily life.</p>
+          <a class="link-pill" href="https://projectluminaedu-ai.github.io/lumina-website/" target="_blank" rel="noreferrer">Visit Website</a>
+        </article>
+
+        <article class="project-card">
+          <h3>💗 Framingham Risk Score Calculator</h3>
+          <p class="card-copy">A predictive tool for estimating cardiovascular risk (Framingham Risk) using Machine Learning algorithms. I have also published a paper regarding the process of this project.</p>
+          <a class="link-pill" href="https://github.com/afangbc/Framingham-Risk-Predictor" target="_blank" rel="noreferrer">View on GitHub</a>
+        </article>
+
+        <article class="project-card">
+          <h3>🚘 Vigil.ai</h3>
+          <p class="card-copy">WORK IN PROGRESS - An app that moniters drivers and prevents drowsiness-related accidents.</p>
+          <a class="link-pill" href="#" target="_blank" rel="noreferrer">Github</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="music" class="reveal">
+      <h2>Music</h2>
+      <p class="section-text">A simple place to track pieces I enjoy.</p>
+      <div class="music-grid" data-music-list></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-row">
+      <a class="social-link" href="https://www.linkedin.com/in/austin-fang-26173336b/" target="_blank" rel="noreferrer">
+        <img class="social-icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn logo" />
+        LinkedIn
+      </a>
+      <a class="social-link" href="https://github.com/afangbc/" target="_blank" rel="noreferrer">
+        <img class="social-icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub logo" />
+        GitHub
+      </a>
+      <a class="social-link" href="https://youtube.com/afangbc" target="_blank" rel="noreferrer">
+        <img class="social-icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" alt="YouTube logo" />
+        YouTube
+      </a>
+    </div>
+  </footer>
+
+  <script src="music-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
