@@ -111,6 +111,19 @@ section:not(.hero) {
 
 .hero {
   padding-top: 36px;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.hero-photo {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
 }
 
 .eyebrow {
@@ -173,6 +186,13 @@ h3 {
 .lead {
   font-size: 1.04rem;
   max-width: 680px;
+}
+
+/* Emphasis helper: brightens text instead of bolding it.
+   Usage anywhere: <span class="hl">text to highlight</span> */
+.hl {
+  color: var(--text);
+  font-weight: inherit;
 }
 
 .section-text {
@@ -401,6 +421,15 @@ footer {
 @media (max-width: 760px) {
   .about-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+
+  .hero-photo {
+    max-width: 200px;
   }
 }
 
